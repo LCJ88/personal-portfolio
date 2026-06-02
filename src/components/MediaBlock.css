@@ -1,0 +1,25 @@
+.media-block {
+  position: absolute;
+  inset: 0;
+}
+
+.media-block img,
+.media-block video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.media-block--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #c8c0b4;
+}
+
+.media-block--placeholder span {
+  color: #7a7068;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}

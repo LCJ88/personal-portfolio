@@ -1,0 +1,43 @@
+.portfolio {
+  padding: var(--section-padding);
+  border-top: 1px solid var(--warm-gray);
+}
+
+.portfolio__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.portfolio__header {
+  margin-bottom: 56px;
+}
+
+.portfolio__title {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.portfolio__sub {
+  font-size: 1rem;
+  color: #7a7068;
+}
+
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+@media (max-width: 1024px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+}

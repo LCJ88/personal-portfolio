@@ -1,0 +1,73 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 48px;
+  transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+}
+
+.nav--scrolled {
+  background: rgba(250, 247, 242, 0.95);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 1px 0 var(--warm-gray);
+  padding: 16px 48px;
+}
+
+.nav__name {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+.nav__links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+}
+
+.nav__links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  position: relative;
+  padding-bottom: 3px;
+}
+
+.nav__links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--terracotta);
+  transition: width 0.25s ease;
+}
+
+.nav__links a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .nav {
+    padding: 20px 24px;
+  }
+  .nav--scrolled {
+    padding: 14px 24px;
+  }
+  .nav__links {
+    gap: 20px;
+  }
+  .nav__links a {
+    font-size: 0.8rem;
+  }
+}

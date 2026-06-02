@@ -1,0 +1,29 @@
+.yt-wrap {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background: var(--ink);
+  border-radius: 4px 4px 0 0;
+  overflow: hidden;
+}
+
+.yt-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.yt-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #e8e3db;
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9a9088;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}

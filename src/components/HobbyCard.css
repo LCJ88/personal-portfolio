@@ -1,0 +1,49 @@
+.hobby-card {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #c8c0b4;
+}
+
+.hobby-card__media {
+  position: relative;
+  height: 420px;
+}
+
+.hobby-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 30%,
+    rgba(20, 16, 14, 0.72) 100%
+  );
+}
+
+.hobby-card__text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px 28px 32px;
+  color: var(--white);
+}
+
+.hobby-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hobby-card__caption {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+@media (max-width: 768px) {
+  .hobby-card__media {
+    height: 340px;
+  }
+}

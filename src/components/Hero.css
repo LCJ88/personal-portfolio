@@ -1,0 +1,127 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 120px 80px 80px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero__text {
+  flex: 1;
+  max-width: 560px;
+}
+
+.hero__headline {
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+}
+
+.hero__sub {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: #5a5249;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 440px;
+}
+
+.hero__cta {
+  display: inline-block;
+  background: var(--terracotta);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  border-radius: 2px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero__cta:hover {
+  background: var(--terracotta-dark);
+  transform: translateY(-2px);
+}
+
+.hero__photo-wrap {
+  flex: 0 0 420px;
+  position: relative;
+  height: 520px;
+}
+
+.hero__photo-shadow {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 100%;
+  height: 100%;
+  background: var(--terracotta-light);
+  border-radius: 4px;
+  opacity: 0.35;
+}
+
+.hero__photo {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--warm-gray);
+}
+
+.hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.hero__photo-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--warm-gray);
+  color: #8a8278;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+/* Hide placeholder once real image loads */
+.hero__img[src]:not([src=""]) + .hero__photo-placeholder {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding: 120px 40px 72px;
+    text-align: center;
+  }
+  .hero__text {
+    max-width: 100%;
+  }
+  .hero__sub {
+    margin: 0 auto 36px;
+  }
+  .hero__photo-wrap {
+    flex: none;
+    width: 280px;
+    height: 340px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 100px 24px 60px;
+  }
+}

@@ -1,0 +1,37 @@
+.hobbies {
+  padding: var(--section-padding);
+  border-top: 1px solid var(--warm-gray);
+}
+
+.hobbies__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.hobbies__header {
+  margin-bottom: 56px;
+}
+
+.hobbies__title {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.hobbies__sub {
+  font-size: 1rem;
+  color: #7a7068;
+}
+
+.hobbies__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .hobbies__grid {
+    grid-template-columns: 1fr;
+  }
+}
